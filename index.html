@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iron Pulse Fitness – Gym in Ulhasnagar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif']},colors:{ink:'#09090B',card:'#111827',brand:'#F97316',amber2:'#F59E0B'}}}}
+</script>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{background:#09090B;color:#fff;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#09090B;z-index:60}
+header{top:env(safe-area-inset-top,0px)}
+.grad{background:linear-gradient(90deg,#F97316,#F59E0B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{background:linear-gradient(90deg,#F97316,#F59E0B);color:#09090B;font-weight:800;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(249,115,22,.4)}
+.hero{background:radial-gradient(60% 50% at 80% 0%,rgba(249,115,22,.28),transparent),radial-gradient(40% 40% at 0% 100%,rgba(245,158,11,.14),transparent)}
+.tab.active{background:#F97316;color:#09090B;border-color:#F97316}
+.fade{animation:f .4s ease both}@keyframes f{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+input,select{background:#09090B;border:1px solid #374151;color:#fff}
+input:focus,select:focus{outline:2px solid #F97316;border-color:transparent}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky z-50 bg-ink/90 backdrop-blur border-b border-white/10">
+ <div class="max-w-6xl mx-auto px-4 h-[68px] flex items-center justify-between">
+  <a href="#home" class="flex items-center gap-2 font-extrabold text-lg">
+   <span class="w-9 h-9 rounded-lg btn grid place-items-center"><i data-lucide="dumbbell" class="w-5 h-5"></i></span>
+   <span data-cfg="name"></span>
+  </a>
+  <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-300">
+   <a href="#programs" class="hover:text-brand">Programs</a><a href="#plans" class="hover:text-brand">Plans</a>
+   <a href="#transformations" class="hover:text-brand">Transformations</a><a href="#join" class="hover:text-brand">Join</a>
+   <a href="#join" class="btn px-5 py-2.5 rounded-full">Book Free Trial</a>
+  </nav>
+  <button id="menuBtn" class="md:hidden p-2" aria-label="Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+ </div>
+ <div id="mobileNav" class="hidden md:hidden border-t border-white/10 bg-ink px-4 py-4 space-y-1 text-base font-semibold">
+  <a href="#programs" class="block py-2">Programs</a><a href="#plans" class="block py-2">Plans</a>
+  <a href="#transformations" class="block py-2">Transformations</a><a href="#join" class="block py-2">Join</a>
+  <a href="#join" class="btn block text-center py-3 rounded-full mt-2">Book Free Trial</a>
+ </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+ <div class="max-w-6xl mx-auto px-4 pt-14 pb-16 md:pt-24 md:pb-24 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+   <span class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-amber2 border border-amber2/30 rounded-full px-3 py-1"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i><span data-cfg="loc"></span></span>
+   <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05]">Build Strength.<br><span class="grad">Burn Fat. Own Your Pulse.</span></h1>
+   <p class="mt-5 text-gray-300 text-base sm:text-lg max-w-xl">Strength training, fat loss, muscle gain and cardio, guided by certified personal trainers on a premium AC workout floor. Your first session is on us.</p>
+   <div class="mt-7 flex flex-col sm:flex-row gap-3">
+    <a href="#join" class="btn px-7 py-4 rounded-full text-center inline-flex items-center justify-center gap-2"><i data-lucide="calendar-check" class="w-5 h-5"></i>Book Free Trial</a>
+    <a data-wa="Hi! I’d like to enquire about gym memberships." target="_blank" rel="noopener" class="px-7 py-4 rounded-full text-center font-bold border border-green-500/60 text-green-400 hover:bg-green-500/10 inline-flex items-center justify-center gap-2"><i data-lucide="message-circle" class="w-5 h-5"></i>WhatsApp Enquiry</a>
+   </div>
+   <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-gray-200">
+    <div class="bg-card rounded-xl p-3 flex flex-col gap-2 border border-white/5"><i data-lucide="settings-2" class="w-5 h-5 text-brand"></i>Imported Equipment</div>
+    <div class="bg-card rounded-xl p-3 flex flex-col gap-2 border border-white/5"><i data-lucide="badge-check" class="w-5 h-5 text-brand"></i>Certified Trainers</div>
+    <div class="bg-card rounded-xl p-3 flex flex-col gap-2 border border-white/5"><i data-lucide="snowflake" class="w-5 h-5 text-brand"></i>AC Workout Floor</div>
+    <div class="bg-card rounded-xl p-3 flex flex-col gap-2 border border-white/5"><i data-lucide="users" class="w-5 h-5 text-brand"></i>500+ Active Members</div>
+   </div>
+  </div>
+  <div class="grid grid-cols-2 gap-3">
+   <div class="bg-card rounded-2xl p-6 border border-white/5"><i data-lucide="dumbbell" class="w-8 h-8 text-brand"></i><p class="mt-3 font-extrabold text-xl">Strength</p><p class="text-sm text-gray-400">Free weights &amp; machines</p></div>
+   <div class="bg-card rounded-2xl p-6 border border-white/5 mt-6"><i data-lucide="flame" class="w-8 h-8 text-brand"></i><p class="mt-3 font-extrabold text-xl">Fat Loss</p><p class="text-sm text-gray-400">Diet + training plans</p></div>
+   <div class="bg-card rounded-2xl p-6 border border-white/5"><i data-lucide="trending-up" class="w-8 h-8 text-brand"></i><p class="mt-3 font-extrabold text-xl">Muscle Gain</p><p class="text-sm text-gray-400">Progressive overload</p></div>
+   <div class="bg-card rounded-2xl p-6 border border-white/5 mt-6"><i data-lucide="heart-pulse" class="w-8 h-8 text-brand"></i><p class="mt-3 font-extrabold text-xl">Cardio</p><p class="text-sm text-gray-400">Treadmills, bikes, HIIT</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="programs" class="max-w-6xl mx-auto px-4 py-16">
+ <p class="text-brand font-bold text-sm tracking-widest uppercase">Programs &amp; Facilities</p>
+ <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Train the way <span class="grad">you want</span></h2>
+ <div id="tabs" class="mt-6 flex gap-2 overflow-x-auto pb-2 -mx-4 px-4 text-sm font-bold whitespace-nowrap"></div>
+ <div id="programGrid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<section id="plans" class="bg-card/60 border-y border-white/5">
+ <div class="max-w-6xl mx-auto px-4 py-16">
+  <p class="text-brand font-bold text-sm tracking-widest uppercase text-center">Membership Plans</p>
+  <h2 class="text-3xl md:text-4xl font-extrabold mt-2 text-center">Simple pricing. <span class="grad">No hidden fees.</span></h2>
+  <div id="planGrid" class="mt-10 grid md:grid-cols-3 gap-6 items-stretch"></div>
+  <p class="text-center text-xs text-gray-400 mt-6">Prices inclusive of GST. Admission fee waived on all plans this month.</p>
+ </div>
+</section>
+
+<section id="transformations" class="max-w-6xl mx-auto px-4 py-16">
+ <p class="text-brand font-bold text-sm tracking-widest uppercase">Member Transformations</p>
+ <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Real people. <span class="grad">Real results.</span></h2>
+ <div id="tGrid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+</section>
+
+<section id="join" class="bg-card/60 border-t border-white/5">
+ <div class="max-w-6xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-10">
+  <div>
+   <p class="text-brand font-bold text-sm tracking-widest uppercase">Free Trial</p>
+   <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Book your <span class="grad">free session</span></h2>
+   <form id="trialForm" class="mt-6 space-y-4" novalidate>
+    <div><label class="text-sm font-semibold" for="fn">Full Name</label><input id="fn" required class="mt-1 w-full rounded-xl px-4 py-3" placeholder="e.g. Rahul Sharma" autocomplete="name"></div>
+    <div><label class="text-sm font-semibold" for="ph">Phone / WhatsApp Number</label><input id="ph" required inputmode="numeric" maxlength="10" class="mt-1 w-full rounded-xl px-4 py-3" placeholder="10-digit mobile number" autocomplete="tel-national"></div>
+    <div class="grid sm:grid-cols-2 gap-4">
+     <div><label class="text-sm font-semibold" for="goal">Fitness Goal</label><select id="goal" class="mt-1 w-full rounded-xl px-4 py-3"><option>Weight Loss</option><option>Muscle Gain</option><option>General Fitness</option><option>Strength Training</option></select></div>
+     <div><label class="text-sm font-semibold" for="batch">Preferred Batch</label><select id="batch" class="mt-1 w-full rounded-xl px-4 py-3"><option>Morning (5 AM – 9 AM)</option><option>Afternoon (11 AM – 2 PM)</option><option>Evening (5 PM – 10 PM)</option></select></div>
+    </div>
+    <p id="err" class="text-red-400 text-sm hidden"></p>
+    <button class="btn w-full py-4 rounded-full">Book My Free Trial</button>
+   </form>
+   <div id="confirm" class="hidden fade mt-6 rounded-2xl border border-green-500/40 bg-green-500/10 p-5">
+    <p class="font-extrabold text-green-400 flex items-center gap-2"><i data-lucide="circle-check" class="w-5 h-5"></i>You’re booked in!</p>
+    <p id="confirmText" class="text-sm text-gray-200 mt-2"></p>
+    <a id="confirmWa" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 bg-green-500 text-ink font-bold px-5 py-3 rounded-full"><i data-lucide="message-circle" class="w-5 h-5"></i>Confirm on WhatsApp</a>
+   </div>
+  </div>
+  <div class="space-y-5">
+   <div class="rounded-2xl overflow-hidden border border-white/10 h-56 relative grid place-items-center" style="background:repeating-linear-gradient(45deg,#111827,#111827 14px,#0f1624 14px,#0f1624 28px)">
+    <div class="text-center"><i data-lucide="map-pin" class="w-10 h-10 text-brand mx-auto"></i><p class="font-bold mt-2" data-cfg="name"></p><p class="text-xs text-gray-400">Map placeholder – embed Google Maps here</p></div>
+   </div>
+   <div class="bg-ink rounded-2xl p-5 border border-white/10 space-y-4 text-sm">
+    <p class="flex gap-3"><i data-lucide="map-pin" class="w-5 h-5 text-brand shrink-0"></i><span data-cfg="addr"></span></p>
+    <p class="flex gap-3"><i data-lucide="phone" class="w-5 h-5 text-brand shrink-0"></i><a data-cfg="tel" data-tel class="hover:text-brand"></a></p>
+    <div class="flex gap-3"><i data-lucide="clock" class="w-5 h-5 text-brand shrink-0"></i>
+     <div class="w-full"><p class="flex justify-between"><span>Mon – Sat</span><span class="text-gray-300">5:00 AM – 10:00 PM</span></p><p class="flex justify-between mt-1"><span>Sunday</span><span class="text-gray-300">6:00 AM – 12:00 PM</span></p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="border-t border-white/10 bg-ink">
+ <div class="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-3 gap-6 text-sm text-gray-400">
+  <div><p class="font-extrabold text-white text-lg" data-cfg="name"></p><p class="mt-2">Strength. Discipline. Results.</p></div>
+  <div class="space-y-1"><p class="font-bold text-white">Explore</p><a href="#programs" class="block hover:text-brand">Programs</a><a href="#plans" class="block hover:text-brand">Plans</a><a href="#transformations" class="block hover:text-brand">Transformations</a><a href="#join" class="block hover:text-brand">Book Free Trial</a></div>
+  <div class="space-y-1"><p class="font-bold text-white">Contact</p><p data-cfg="loc"></p><p data-cfg="tel"></p></div>
+ </div>
+ <p class="text-center text-xs text-gray-500 pb-24 pt-2">© <span id="yr"></span> <span data-cfg="name"></span>. All rights reserved. Demo website.</p>
+</footer>
+
+<a id="floatWa" data-wa="Hi! I’d like to book a free trial session at your gym." target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed right-4 z-50 w-14 h-14 rounded-full bg-green-500 grid place-items-center shadow-lg shadow-green-500/40 hover:scale-110 transition" style="bottom:calc(16px + env(safe-area-inset-bottom,0px))"><i data-lucide="message-circle" class="w-7 h-7 text-white"></i></a>
+
+<script>
+const CFG={name:'Iron Pulse Fitness',loc:'Ulhasnagar, Maharashtra',phone:'9876543210',addr:'Shop 12, Ground Floor, Main Market Road, Camp No. 3, Ulhasnagar, Maharashtra 421003'};
+const waLink=t=>`https://wa.me/91${CFG.phone}?text=${encodeURIComponent(t)}`;
+const $=s=>document.querySelector(s);
+const fmt=n=>'₹'+n.toLocaleString('en-IN');
+
+const programs=[
+ {c:'strength',i:'dumbbell',t:'Bodybuilding & Powerlifting',d:'Heavy compound lifts on imported racks, plates and Olympic bars.',b:['Hypertrophy splits','Spotter support','Progress tracking'],tm:'6–9 AM · 5–10 PM'},
+ {c:'strength',i:'activity',t:'Functional Strength',d:'Build usable strength, mobility and posture with kettlebells and cables.',b:['Better posture','Injury prevention','All fitness levels'],tm:'7–10 AM · 6–9 PM'},
+ {c:'loss',i:'flame',t:'Fat Loss Program',d:'Structured training plus a practical Indian diet plan for steady fat loss.',b:['Custom diet chart','Weekly weigh-ins','Habit coaching'],tm:'5–9 AM · 5–9 PM'},
+ {c:'loss',i:'heart-pulse',t:'Cardio Zone',d:'Treadmills, cross-trainers, spin bikes and rowers in a cool AC space.',b:['Heart health','Stamina boost','Fully air-conditioned'],tm:'5 AM – 10 PM'},
+ {c:'pt',i:'user-check',t:'1-on-1 Personal Training',d:'Certified trainers design every session around your body and your goal.',b:['Personalised plan','Form correction','Priority slots'],tm:'By appointment'},
+ {c:'pt',i:'zap',t:'CrossFit & HIIT Classes',d:'High-energy group classes that torch calories and build real athleticism.',b:['Small batches','Fun group energy','45-min sessions'],tm:'6:30 AM · 7 PM'}
+];
+const cats=[['all','All'],['strength','Strength & Bodybuilding'],['loss','Weight Loss & Cardio'],['pt','Personal Training & CrossFit']];
+function renderPrograms(f){
+ $('#tabs').innerHTML=cats.map(([k,l])=>`<button data-k="${k}" class="tab border border-white/15 rounded-full px-4 py-2 ${k===f?'active':'text-gray-300'}">${l}</button>`).join('');
+ $('#programGrid').innerHTML=programs.filter(p=>f==='all'||p.c===f).map(p=>`
+ <article class="fade bg-card rounded-2xl p-6 border border-white/5 hover:border-brand/50 transition">
+  <span class="w-12 h-12 rounded-xl bg-brand/15 grid place-items-center"><i data-lucide="${p.i}" class="w-6 h-6 text-brand"></i></span>
+  <h3 class="mt-4 font-extrabold text-lg">${p.t}</h3><p class="text-sm text-gray-400 mt-1">${p.d}</p>
+  <ul class="mt-4 space-y-1.5 text-sm">${p.b.map(x=>`<li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-amber2 mt-0.5 shrink-0"></i>${x}</li>`).join('')}</ul>
+  <p class="mt-4 pt-4 border-t border-white/10 text-xs text-gray-300 flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-brand"></i>${p.tm}</p>
+ </article>`).join('');
+ lucide.createIcons();
+}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)renderPrograms(b.dataset.k)});
+
+const plans=[
+ {n:'Basic Gym',per:'1 Month',p:1500,f:['Full gym floor access','Cardio &amp; strength zones','Locker &amp; shower','Free fitness assessment']},
+ {n:'Strength + Cardio',per:'3 Months',p:3900,pop:1,f:['Everything in Basic','Group classes (HIIT)','Custom workout plan','Diet guidance chart','Save ₹600']},
+ {n:'Transformation + Personal Coaching',per:'12 Months',p:12999,f:['Everything in Quarterly','Certified personal trainer','Monthly body composition scan','Supplement guidance','Save ₹5,000']}
+];
+$('#planGrid').innerHTML=plans.map(x=>`
+ <div class="relative rounded-2xl p-7 flex flex-col ${x.pop?'bg-ink border-2 border-brand shadow-xl shadow-brand/10 md:scale-105':'bg-ink border border-white/10'}">
+  ${x.pop?'<span class="absolute -top-3 left-1/2 -translate-x-1/2 btn text-xs px-3 py-1 rounded-full">MOST POPULAR</span>':''}
+  <p class="text-sm font-bold text-amber2">${x.per}</p><h3 class="font-extrabold text-xl mt-1">${x.n}</h3>
+  <p class="mt-4"><span class="text-4xl font-extrabold">${fmt(x.p)}</span></p>
+  <ul class="mt-5 space-y-2.5 text-sm flex-1">${x.f.map(i=>`<li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>${i}</li>`).join('')}</ul>
+  <a data-wa="Hi! I want to join the ${x.n} plan (${x.per}, ${fmt(x.p)}) at ${CFG.name}." target="_blank" rel="noopener" class="${x.pop?'btn':'border border-brand text-brand hover:bg-brand hover:text-ink font-bold'} mt-6 py-3.5 rounded-full text-center transition">Join Now</a>
+ </div>`).join('');
+
+const trans=[
+ {n:'Rohit Patil',g:'12 kg Fat Loss',m:'4 months',r:'Lost 12 kg and my energy is unreal. The diet chart was easy to follow.'},
+ {n:'Sneha Gupta',g:'8 kg Fat Loss',m:'3 months',r:'The AC floor and friendly trainers made me actually enjoy workouts.'},
+ {n:'Aman Khan',g:'Lean Muscle Gain +6 kg',m:'6 months',r:'Skinny to strong. My trainer fixed my form and my progress took off.'},
+ {n:'Priya Nair',g:'Strength &amp; Stamina',m:'5 months',r:'I can now deadlift my body weight. Best decision I made this year!'}
+];
+$('#tGrid').innerHTML=trans.map(t=>`
+ <article class="bg-card rounded-2xl p-6 border border-white/5">
+  <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-full btn grid place-items-center text-lg">${t.n[0]}</span><div><p class="font-bold">${t.n}</p><p class="text-xs text-gray-400">${t.m} with us</p></div></div>
+  <p class="mt-4 inline-block bg-brand/15 text-brand font-extrabold text-sm px-3 py-1.5 rounded-full">${t.g}</p>
+  <div class="flex gap-0.5 mt-3 text-amber2">${'<i data-lucide="star" class="w-4 h-4 fill-current"></i>'.repeat(5)}</div>
+  <p class="text-sm text-gray-300 mt-2">“${t.r}”</p>
+ </article>`).join('');
+
+document.querySelectorAll('[data-cfg]').forEach(e=>{e.textContent=e.dataset.cfg==='tel'?'+91 '+CFG.phone.slice(0,5)+' '+CFG.phone.slice(5):CFG[e.dataset.cfg]});
+document.querySelectorAll('[data-tel]').forEach(e=>e.href='tel:+91'+CFG.phone);
+document.querySelectorAll('[data-wa]').forEach(e=>e.href=waLink(e.dataset.wa.replace('your gym',CFG.name)));
+$('#yr').textContent=new Date().getFullYear();
+$('#menuBtn').onclick=()=>$('#mobileNav').classList.toggle('hidden');
+$('#mobileNav').onclick=e=>{if(e.target.tagName==='A')$('#mobileNav').classList.add('hidden')};
+
+$('#trialForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('#fn').value.trim(),p=$('#ph').value.trim(),er=$('#err');
+ if(n.length<2){er.textContent='Please enter your full name.';er.classList.remove('hidden');return}
+ if(!/^[6-9]\d{9}$/.test(p)){er.textContent='Please enter a valid 10-digit Indian mobile number.';er.classList.remove('hidden');return}
+ er.classList.add('hidden');
+ const g=$('#goal').value,b=$('#batch').value;
+ $('#confirmText').textContent=`Thanks ${n.split(' ')[0]}! We’ve noted your ${g} goal for the ${b} batch. Our team will call you on ${p} shortly.`;
+ $('#confirmWa').href=waLink(`Hi! I’m ${n} (${p}). I’d like to book a free trial.\nGoal: ${g}\nBatch: ${b}`);
+ $('#confirm').classList.remove('hidden');$('#trialForm').classList.add('hidden');
+ lucide.createIcons();$('#confirm').scrollIntoView({behavior:'smooth',block:'center'});
+});
+renderPrograms('all');
+</script>
+</body>
+</html>
